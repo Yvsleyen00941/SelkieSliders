@@ -1,11 +1,10 @@
 # SelkieSliders
 
 [![Swift](https://img.shields.io/badge/Swift-6-orange?style=flat-square&logo=swift)](https://swift.org)
-[![Platforms](https://img.shields.io/badge/Platforms-macOS_14_%7C_iOS_17_%7C_visionOS_1-lightgrey?style=flat-square&logo=apple)](Package.swift)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
 
 **Two SwiftUI sliders: volume as a tide, brightness as the sun.** The water rises, gets rough while you drag and has a
-line of foam. The sun climbs from a sky full of stars to plain day. No dependencies.
+line of foam. The sun climbs from a sky full of stars to plain day. macOS 14, iOS 17, visionOS 1. No dependencies.
 
 ![A finger slides the tide out and back in, then lowers the sun until the stars come out](docs/sliders.webp)
 

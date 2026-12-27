@@ -101,6 +101,8 @@ along the edge of the trackpad: the tide is on the right, the sun is on the left
 brew install --cask Yvsleyen00941/tap/selkie
 ```
 
+For a website there is [tide-slider](https://github.com/Yvsleyen00941/tide-slider): the same two, as web components.
+
 ## License
 
 [MIT](LICENSE). Made with the help of AI (Claude).

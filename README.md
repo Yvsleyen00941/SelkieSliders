@@ -1,7 +1,7 @@
 # SelkieSliders
 
 [![Swift](https://img.shields.io/badge/Swift-6-orange?style=flat-square&logo=swift)](https://swift.org)
-[![Platforms](https://img.shields.io/badge/Platforms-macOS%2014%20%C2%B7%20iOS%2017%20%C2%B7%20visionOS-lightgrey?style=flat-square&logo=apple)](Package.swift)
+[![Platforms](https://img.shields.io/badge/Platforms-macOS_14_%7C_iOS_17_%7C_visionOS_1-lightgrey?style=flat-square&logo=apple)](Package.swift)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
 
 **Two SwiftUI sliders: volume as a tide, brightness as the sun.** The water rises, gets rough while you drag and has a
